@@ -1,0 +1,21 @@
+student_id,student_name,department,semester,section,total_marks,subjects_attempted,absent_subjects,subjects_passed,percentage,failed_subjects,total_classes,classes_attended,attendance_percentage,attendance_status,grade,result,rank
+S012,Priya Kapoor,ECE,3,A,470.0,5,0,5,94.0,0,60,58,96.66666666666667,Eligible,A+,PASS,1
+S004,Ishita Singh,ECE,3,A,452.0,5,0,5,90.4,0,60,57,95.0,Eligible,A+,PASS,2
+S009,Arjun Mehta,ECE,3,A,450.0,5,0,5,90.0,0,60,56,93.33333333333333,Eligible,A+,PASS,3
+S018,Pooja Chauhan,ECE,3,A,449.0,5,0,5,89.8,0,60,60,100.0,Eligible,A,PASS,4
+S001,Aarav Sharma,ECE,3,A,424.0,5,0,5,84.8,0,60,54,90.0,Eligible,A,PASS,5
+S002,Ananya Verma,ECE,3,A,424.0,5,0,5,84.8,0,60,48,80.0,Eligible,A,PASS,5
+S015,Manav Bansal,ECE,3,A,416.0,5,0,5,83.2,0,60,55,91.66666666666666,Eligible,A,PASS,7
+S006,Meera Joshi,ECE,3,A,408.0,5,0,5,81.6,0,60,50,83.33333333333334,Eligible,A,PASS,8
+S003,Rohan Gupta,ECE,3,A,402.0,5,0,5,80.4,0,60,42,70.0,Below Threshold,A,PASS,9
+S017,Dev Patel,ECE,3,A,386.0,5,0,5,77.2,0,60,51,85.0,Eligible,B,PASS,10
+S013,Vivek Tiwari,ECE,3,A,373.0,5,0,5,74.6,0,60,44,73.33333333333333,Below Threshold,B,PASS,11
+S005,Aditya Kumar,ECE,3,A,349.0,5,0,5,69.8,0,60,45,75.0,Eligible,C,PASS,12
+S020,Simran Kaur,ECE,3,A,338.0,5,0,5,67.60000000000001,0,60,47,78.33333333333333,Eligible,C,PASS,13
+S010,Sneha Mishra,ECE,3,A,335.0,5,0,5,67.0,0,60,52,86.66666666666667,Eligible,C,PASS,14
+S014,Kavya Nair,ECE,3,A,306.0,5,0,5,61.199999999999996,0,60,46,76.66666666666667,Eligible,C,PASS,15
+S008,Diya Agarwal,ECE,3,A,304.0,4,1,4,60.8,1,60,35,58.333333333333336,Below Threshold,F,FAIL,16
+S007,Karan Malhotra,ECE,3,A,297.0,5,0,5,59.4,0,60,40,66.66666666666666,Below Threshold,D,PASS,17
+S011,Rahul Yadav,ECE,3,A,250.0,5,0,5,50.0,0,60,43,71.66666666666667,Below Threshold,D,PASS,18
+S016,Riya Saxena,ECE,3,A,226.0,5,0,4,45.2,1,60,38,63.33333333333333,Below Threshold,F,FAIL,19
+S019,Aman Khanna,ECE,3,A,210.0,5,0,3,42.0,2,60,41,68.33333333333333,Below Threshold,F,FAIL,20
